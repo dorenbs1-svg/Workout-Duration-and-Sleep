@@ -1,0 +1,3 @@
+Substantive Variable,varname,Variable Description,Values/Codes,"Notes, including data source"
+Workout Duration,workout_duration,Length of a typical workout session,Minutes: 0=no exercise,Quantitative; class exercise survey
+Hours of Sleep,sleep_hours,Typical amount of sleep per night,Number of hours,Quantitative; class exercise survey
