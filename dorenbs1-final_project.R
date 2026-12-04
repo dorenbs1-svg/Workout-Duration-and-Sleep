@@ -1,0 +1,6 @@
+library (readr)
+data <- read_csv ("data.csv")
+dim(data)
+names(data)
+summary(data)
+table(data$any_exercise, data$healthy_eating)
